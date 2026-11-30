@@ -1,7 +1,7 @@
 {
   "snov_prison": {
-    "currentVersion": "2.5.7",
-    "updateNotes": "The booking terminal now opens right after a server start, without restarting the resource first. ox_lib, oxmysql and ox_inventory are now started automatically before snov_prison."
+    "currentVersion": "2.5.8",
+    "updateNotes": "The contraband shop, the prison stash and the booking terminal are all available right after a server start."
   },
   "snov_stretcher": {
     "currentVersion": "1.7.3",
